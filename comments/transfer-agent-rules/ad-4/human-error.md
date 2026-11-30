@@ -18,6 +18,9 @@ shortenend, that woeld eb soeming aloeng tohe lines that the CEO "had borrowed $
 
 > His agency recovered $7.7 million from Wolfram's properties (including $4 million for the Landmark, which was razed in 1994); $2.4 million from the other partners, and _$6 million from auditing firms that failed to catch the fraud._
 
+[^id]-- the primary audiotr and 6mil claim use Id for minimal ref. this sets up the infra SIPC audit claim (w
+hich is not the full sro arg)
+
 and then into the stetlement in coert aagints thoe aoucodioer
 i jus want to cite the predecesor to EY
 tehi r67 aetet was aobet 6 }}}}}} yearsn into teh ofrad
