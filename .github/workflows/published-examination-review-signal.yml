@@ -1,13 +1,10 @@
 name: Published examination review signal
 
 on:
-  pull_request:
-    branches: [main]
-    types: [opened, reopened, synchronize, ready_for_review, edited]
   pull_request_review:
     types: [submitted, dismissed, edited]
 
-# This workflow may be supplied by a contributor's PR; never give it write access.
+# Review workflows can be changed by a contributor's PR; NEVER give this write access.
 permissions:
   contents: read
 
@@ -15,16 +12,11 @@ jobs:
   signal:
     runs-on: ubuntu-latest
     steps:
-      - name: Signal that examination verification is needed
-        run: echo 'Examination verification requested'
-      # Retain compatibility with the old verifier while this migration is reviewed.
-      - name: Record legacy review signal
-        if: github.event_name == 'pull_request_review'
+      - name: Record PR number as untrusted data
         env:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: printf '%s\n' "$PR_NUMBER" > pr-number.txt
       - uses: actions/upload-artifact@v4
-        if: github.event_name == 'pull_request_review'
         with:
           name: published-examination-pr
           path: pr-number.txt
