@@ -1,1 +1,1 @@
-Pollack sets up insider trading in https://sechistorical.org/wp-content/uploads/20020116PollackIrvingT-v3.pdf#page=21 (SEC v. Texas Gulf Sulphur ~@https://demo.sechistorical.org/collection/papers/2000/2002_0925_enforcementHistory.pdf)
+Pollack sets up insider trading in https://sechistorical.org/wp-content/uploads/20020116PollackIrvingT-v3.pdf#page=21 (SEC v. Texas Gulf Sulphur ~@https://sechistorical.org/wp-content/uploads/2002_0925_enforcementHistory.pdf)
