@@ -30,10 +30,10 @@ These addittional refefnces will not make it into the comment
 -  https://www.govinfo.gov/app/details/USREPORTS-22/USREPORTS-22-738
 -  https://chatgpt.com/share/6b05c50b-7d30-83ea-ae0d-6a2fa4647a22
 
-- https://test.sechistorical.org/collection/papers/1970/1971_0701_SECDemise_02.pdf#page=1
+- https://demo.sechistorical.org/collection/papers/1970/1971_0701_SECDemise_02.pdf#page=1
 - https://chatgpt.com/share/6b05d059-e7d0-83e9-aa85-f15ecee99921 (qutie long, contting the OBB)
 - https://sechistorical.org/wp-content/uploads/1971_0806_MartinReport.pdf#page=4
-- https://test.sechistorical.org/collection/papers/1970/1971_0730_NYSECrisis.pdf#page=42
+- https://sechistorical.org/wp-content/uploads/1971_0730_NYSECrisis.pdf#page=42
 - https://chatgpt.com/share/6b05d624-4964-83ea-8170-fd7d45d8285c (https://en.wikipedia.org/w/index.php?title=Goodbody_%26_Co.)
 - https://openjurist.org/90/tc/465/la-rue-v-commissioner-4706750
 - https://chatgpt.com/share/6b05d654-e7c4-83ea-b63f-f3d8c53e62dc

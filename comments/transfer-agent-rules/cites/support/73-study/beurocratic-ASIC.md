@@ -14,7 +14,7 @@ cite th eformal irc
 
 ### precursory annual report
 
-https://test.sechistorical.org/collection/papers/1970/1971_0201_BasicReport.pdf
+https://demo.sechistorical.org/collection/papers/1970/1971_0201_BasicReport.pdf
 
 there is a lot here
 

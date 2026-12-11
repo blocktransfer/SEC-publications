@@ -4,4 +4,4 @@ Barbour has:
 
 It sorta sets them up like banks, but it's not perfect.
 
-orig from https://test.sechistorical.org/collection/papers/1970/1975_0805_GarrettFordT.pdf#page=3 conetmp.
+orig from https://sechistorical.org/wp-content/uploads/1975_0805_GarrettFordT.pdf#page=3 conetmp.
