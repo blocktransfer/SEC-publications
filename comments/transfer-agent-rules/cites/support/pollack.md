@@ -59,4 +59,4 @@ This request received particularly unique treatment in that it has taken over tw
 
 # DEX Seed
 
-As supra, there wans a stpsndid contetnnoatones citatitn of Pollack in "Soligman" p.509 at https://www.sechistorical.org/museum/galleries/rev/rev03g.php
+As supra, there wans a stpsndid contetnnoatones citatitn of Pollack in "Soligman" p.509 at https://wooten.link/sechistorical-revolution-gallery

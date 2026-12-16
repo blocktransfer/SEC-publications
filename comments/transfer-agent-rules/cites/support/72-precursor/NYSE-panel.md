@@ -1,4 +1,4 @@
-https://sechistorical.org/wp-content/uploads/1971_0730_NYSECrisis.pdf
+https://wooten.link/sechistorical-1971-nyse-crisis
 tt~~
 
 

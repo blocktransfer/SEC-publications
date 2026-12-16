@@ -26,7 +26,7 @@ I also found an unusually useful historical account:
 
 **BASIC: Interindustry Teamwork (1984)**
 
-[Read the historical BASIC report (PDF)](https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf)
+[Read the historical BASIC report (PDF)](https://wooten.link/sechistorical-1984-basic-teamwork)
 
 Its discussion of CCS and DTC's formation, particularly **printed pages 38–43**, gives a detailed chronology:
 
@@ -41,11 +41,11 @@ Its discussion of CCS and DTC's formation, particularly **printed pages 38–43*
 | May 21, 1973 | DTC chairman William Dentzer appeared before the Commission |
 | July 12, 1973 | SEC letter confirming resolution of a disputed participation requirement |
 
-The report specifically says that the **May 8, 1973 SEC letter required certain changes to DTC's rules and other legal documents**. It discusses a dispute over broker-dealer participation, but does not identify the transfer-agent prohibition as one of those changes. [SEC Historical Society](https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf)
+The report specifically says that the **May 8, 1973 SEC letter required certain changes to DTC's rules and other legal documents**. It discusses a dispute over broker-dealer participation, but does not identify the transfer-agent prohibition as one of those changes. [SEC Historical Society](https://wooten.link/sechistorical-1984-basic-teamwork)
 
 This makes the May 8 correspondence an important lead, rather than proof of the deletion.
 
-There is another interesting complication: the BASIC history says its task force independently considered making the depository a **co-transfer agent** in May 1972, but rejected the idea because of procedural complexity, risk, and doubts about processing speed. That provides an alternative documented explanation for opposition to combining those functions, though it does not disprove the account of bank pressure. [SEC Historical Society](https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf)
+There is another interesting complication: the BASIC history says its task force independently considered making the depository a **co-transfer agent** in May 1972, but rejected the idea because of procedural complexity, risk, and doubts about processing speed. That provides an alternative documented explanation for opposition to combining those functions, though it does not disprove the account of bank pressure. [SEC Historical Society](https://wooten.link/sechistorical-1984-basic-teamwork)
 
 ## 3. February 21, 1974 — The SEC chairman explicitly proposes combining the functions
 

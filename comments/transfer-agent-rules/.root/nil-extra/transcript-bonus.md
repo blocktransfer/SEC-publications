@@ -1,6 +1,6 @@
 # Transcript bonus
 
-- https://sechistorical.org/wp-content/uploads/sechistorical-111616-transcript.pdf
+- https://wooten.link/sechistorical-2016-clearing-transcript
 16 November 2016
 good
 > I was interested when Chris was talking that he said that before the financial crisis, before mandatory clearing, clearinghouses were very strong financially. They had to be strong financially because that was the only way they could attract people to clear transactions through them. So they were very sure to be strong financially. When Congress was adopting the mandatory clearing system, someone alerted them to the fact that we’re creating a lot of interconnections here and there’s a real danger with all of these banks and others clearing through these central clearing parties that there could be a failure and a lot of other institutions that are connected to the same or even another clearing party of some kind could get into trouble and be unable to make its own payments which would be the definition of a system risk.
