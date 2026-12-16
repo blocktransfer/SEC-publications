@@ -1,0 +1,1408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commission interpretations — Federal Register page viewer</title>
+  <style>
+    :root{font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1b2838;background:#f8fafc}
+    *{box-sizing:border-box}body{margin:0}
+    header{padding:22px 26px;background:#142d48;color:white}
+    h1{margin:0 0 5px;font-size:23px}header p{color:#dbe6f4;margin:4px 0}header code{color:#fff}
+    section{padding:18px 20px}input{font:inherit;border:1px solid #bfcbd8;border-radius:6px;padding:10px;width:min(550px,100%)}
+    .meta{color:#586879;margin:9px 0}
+    .tablewrap{overflow:auto;box-shadow:0 2px 12px #172b4414;border:1px solid #d9e1e9;border-radius:9px;background:white;max-height:65vh}
+    table{border-collapse:collapse;min-width:1500px;width:100%}
+    th{position:sticky;top:0;z-index:1;background:#eaf0f7;color:#1b3d5e;text-align:left;font-size:12px;padding:11px 10px}
+    td{border-top:1px solid #e7ebef;padding:10px;vertical-align:top}tr:hover td{background:#f4f9ff}
+    td:nth-child(1){font-variant-numeric:tabular-nums;color:#6e7b8d}td:nth-child(2){font-weight:650;white-space:nowrap}
+    td:nth-child(3){min-width:200px;max-width:380px}td:nth-child(4),td:nth-child(5),td:nth-child(6){white-space:nowrap}
+    a{color:#115d9b;text-decoration:none}a:hover{text-decoration:underline}
+    .jump{font-weight:700}.pending{color:#99650a}.checked{color:#17613a}.supplied{color:#445c7c}
+    .details{margin:15px 0;border:1px solid #dde5ef;border-radius:8px;background:#fff;padding:16px}
+    #frame{width:100%;height:70vh;min-height:460px;border:0;background:#eceff2}
+    button{cursor:pointer;border:1px solid #b9c8d8;border-radius:5px;background:#fff;padding:6px 9px;color:#134a79;font:inherit}
+    button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #144f9b;outline-offset:2px}
+    .note{color:#5e6c7c;font-size:12px}footer{padding:16px 26px;color:#627083}
+    .previewLinks{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}.previewLinks a{font-weight:650}
+    .empty{text-align:center;color:#586879;padding:25px}
+    @media(max-width:700px){header{padding:18px}section{padding:10px}.details{padding:10px}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Commission interpretive releases × Federal Register</h1>
+    <p>Newest to oldest. Jump links open the full daily issue at the original printed page when its PDF position is known. The page status distinguishes independently checked, supplied, and pending positions.</p>
+  </header>
+  <section>
+    <label for="query" class="note">Search the catalogue</label>
+    <div><input id="query" placeholder="Release, date, title, file number, or citation"></div>
+    <div class="meta" id="count" role="status" aria-live="polite"></div>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Interpretive releases">
+      <table>
+        <thead><tr>
+          <th scope="col">#</th><th scope="col">Release / file no.</th><th scope="col">Subject</th><th scope="col">Issued</th>
+          <th scope="col">FR publication</th><th scope="col">FR citation</th><th scope="col">PDF page / status</th>
+          <th scope="col">Start at interpretation</th><th scope="col">Full FR issue</th><th scope="col">Commission document</th><th scope="col">Separate FR document</th><th scope="col">Page preview</th>
+        </tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+    <div class="details" id="preview">
+      <b id="previewTitle" tabindex="-1">Select Preview to inspect the original publication.</b>
+      <p class="note" id="previewStatus"></p>
+      <div class="previewLinks" id="previewLinks"></div>
+      <div id="previewNotes"></div>
+      <iframe id="frame" loading="lazy" title="Original Federal Register publication preview" hidden></iframe>
+    </div>
+    <p class="note">The preview loads the government publication remotely, not an embedded image or local PDF. If the site blocks inline viewing, open the original document in a new tab.</p>
+    <noscript><p>The interactive viewer requires JavaScript. The complete <a href="interpretives.md">Markdown catalogue</a> is also available.</p></noscript>
+  </section>
+  <footer>Sources: <a href="https://www.sec.gov/taxonomy/term/178891" target="_blank" rel="noopener noreferrer">Commission interpretive release index</a> · <a href="https://www.govinfo.gov/help/fr" target="_blank" rel="noopener noreferrer">GovInfo Federal Register</a> · <a href="interpretives.md">Markdown catalogue and publication notes</a>. PDF page indices are 1-based viewer positions, not printed Federal Register page numbers.</footer>
+  <script>
+    /* CATALOGUE START */
+const entries = [
+  {
+    "index": 1,
+    "release": "IA-7041",
+    "date": "2026-12-02",
+    "title": "Supplementary guidance on investment adviser proxy voting responsibilities",
+    "fileNo": "—",
+    "frDate": "2026-12-04",
+    "frCitation": "91 FR 79490",
+    "citationUrl": "https://www.govinfo.gov/link/fr/91/79490",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/FR-2026-12-04.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/FR-2026-12-04.pdf#page=35",
+    "page": 35,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/other/2026/ia-7041.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers",
+    "notes": []
+  },
+  {
+    "index": 2,
+    "release": "33-11412 / 34-105020",
+    "date": "2026-03-17",
+    "title": "Crypto assets and transactions",
+    "fileNo": "S7-2026-09",
+    "frDate": "2026-03-23",
+    "frCitation": "91 FR 13714",
+    "citationUrl": "https://www.govinfo.gov/link/fr/91/13714",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2026-03-23/pdf/FR-2026-03-23.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2026-03-23/pdf/FR-2026-03-23.pdf#page=18",
+    "page": 18,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2026/33-11412.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 3,
+    "release": "33-10751 / 34-88094",
+    "date": "2020-01-30",
+    "title": "Management’s Discussion and Analysis (MD\u0026A)",
+    "fileNo": "—",
+    "frDate": "2020-02-25",
+    "frCitation": "85 FR 10568",
+    "citationUrl": "https://www.govinfo.gov/link/fr/85/10568",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2020-02-25/pdf/FR-2020-02-25.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2020-02-25/pdf/FR-2020-02-25.pdf#page=21",
+    "page": 21,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2020/33-10751.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": [
+      "Also identified as FR-87 in the published release."
+    ]
+  },
+  {
+    "index": 4,
+    "release": "34-86721",
+    "date": "2019-08-21",
+    "title": "Proxy voting advice",
+    "fileNo": "—",
+    "frDate": "2019-09-10",
+    "frCitation": "84 FR 47416",
+    "citationUrl": "https://www.govinfo.gov/link/fr/84/47416",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2019-09-10/pdf/FR-2019-09-10.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2019-09-10/pdf/FR-2019-09-10.pdf#page=19",
+    "page": 19,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2019/34-86721.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 5,
+    "release": "IA-5248",
+    "date": "2019-06-05",
+    "title": "Investment adviser standard of conduct",
+    "fileNo": "S7-07-18",
+    "frDate": "2019-07-12",
+    "frCitation": "84 FR 33669",
+    "citationUrl": "https://www.govinfo.gov/link/fr/84/33669",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2019-07-12/pdf/FR-2019-07-12.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2019/ia-5248.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.govinfo.gov/content/pkg/FR-2019-07-12/pdf/2019-12208.pdf#page=1",
+    "notes": []
+  },
+  {
+    "index": 6,
+    "release": "IA-5249",
+    "date": "2019-06-05",
+    "title": "Solely incidental broker-dealer exclusion from adviser definition",
+    "fileNo": "S7-07-18",
+    "frDate": "2019-07-12",
+    "frCitation": "84 FR 33681",
+    "citationUrl": "https://www.govinfo.gov/link/fr/84/33681",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2019-07-12/pdf/FR-2019-07-12.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2019/ia-5249.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.govinfo.gov/content/pkg/FR-2019-07-12/pdf/2019-12209.pdf#page=1",
+    "notes": []
+  },
+  {
+    "index": 7,
+    "release": "IA-4889",
+    "date": "2018-04-18",
+    "title": "Proposed interpretation of investment adviser conduct",
+    "fileNo": "S7-09-18",
+    "frDate": "2018-05-09",
+    "frCitation": "83 FR 21203",
+    "citationUrl": "https://www.govinfo.gov/link/fr/83/21203",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2018-05-09/pdf/FR-2018-05-09.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/rules/proposed/2018/ia-4889.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.govinfo.gov/content/pkg/FR-2018-05-09/pdf/2018-08679.pdf#page=1",
+    "notes": []
+  },
+  {
+    "index": 8,
+    "release": "33-10459 / 34-82746",
+    "date": "2018-02-21",
+    "title": "Public company cybersecurity disclosures",
+    "fileNo": "—",
+    "frDate": "2018-02-26",
+    "frCitation": "83 FR 8166",
+    "citationUrl": "https://www.govinfo.gov/link/fr/83/8166",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2018-02-26/pdf/FR-2018-02-26.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2018-02-26/pdf/FR-2018-02-26.pdf#page=8",
+    "page": 8,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2018/33-10459.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 9,
+    "release": "33-10415 / 34-81673",
+    "date": "2017-09-21",
+    "title": "Pay ratio disclosure",
+    "fileNo": "S7-07-13",
+    "frDate": "2017-09-27",
+    "frCitation": "82 FR 44917",
+    "citationUrl": "https://www.govinfo.gov/link/fr/82/44917",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/FR-2017-09-27.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2017-09-27/pdf/FR-2017-09-27.pdf#page=46",
+    "page": 46,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2017/33-10415.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 10,
+    "release": "33-10402 / 34-81428 / IC-32784",
+    "date": "2017-08-18",
+    "title": "Revenue recognition for bill-and-hold arrangements",
+    "fileNo": "—",
+    "frDate": "2017-08-29",
+    "frCitation": "82 FR 41147",
+    "citationUrl": "https://www.govinfo.gov/link/fr/82/41147",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2017-08-29/pdf/FR-2017-08-29.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2017-08-29/pdf/FR-2017-08-29.pdf#page=212",
+    "page": 212,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2017/33-10402.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 11,
+    "release": "33-10403 / 34-81429 / IC-32785",
+    "date": "2017-08-18",
+    "title": "Vaccine stockpile accounting guidance update",
+    "fileNo": "—",
+    "frDate": "2017-08-29",
+    "frCitation": "82 FR 41149",
+    "citationUrl": "https://www.govinfo.gov/link/fr/82/41149",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2017-08-29/pdf/FR-2017-08-29.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2017-08-29/pdf/FR-2017-08-29.pdf#page=214",
+    "page": 214,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2017/33-10403.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 12,
+    "release": "34-78102",
+    "date": "2016-06-17",
+    "title": "Automated quotations under Regulation NMS (final interpretation)",
+    "fileNo": "S7-03-16",
+    "frDate": "2016-06-23",
+    "frCitation": "81 FR 40785",
+    "citationUrl": "https://www.govinfo.gov/link/fr/81/40785",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2016-06-23/pdf/FR-2016-06-23.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2016-06-23/pdf/FR-2016-06-23.pdf#page=17",
+    "page": 17,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2016/34-78102.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 13,
+    "release": "33-10062",
+    "date": "2016-04-04",
+    "title": "Certain natural gas and electric power contracts",
+    "fileNo": "S7-05-16",
+    "frDate": "2016-04-08",
+    "frCitation": "81 FR 20583",
+    "citationUrl": "https://www.govinfo.gov/link/fr/81/20583",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2016-04-08/pdf/FR-2016-04-08.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2016/33-10062.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.govinfo.gov/content/pkg/FR-2016-04-08/pdf/2016-08076.pdf#page=1",
+    "notes": [
+      "The published item also identifies Release 34-77506."
+    ]
+  },
+  {
+    "index": 14,
+    "release": "34-77407",
+    "date": "2016-03-18",
+    "title": "Automated quotations under Regulation NMS (proposed)",
+    "fileNo": "S7-03-16",
+    "frDate": "2016-03-24",
+    "frCitation": "81 FR 15660",
+    "citationUrl": "https://www.govinfo.gov/link/fr/81/15660",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2016-03-24/pdf/FR-2016-03-24.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2016-03-24/pdf/FR-2016-03-24.pdf#page=55",
+    "page": 55,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2016/34-77407.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 15,
+    "release": "34-75592",
+    "date": "2015-08-04",
+    "title": "Whistleblower rules under Exchange Act Section 21F",
+    "fileNo": "—",
+    "frDate": "2015-08-10",
+    "frCitation": "80 FR 47829",
+    "citationUrl": "https://www.govinfo.gov/link/fr/80/47829",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2015-08-10/pdf/FR-2015-08-10.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2015-08-10/pdf/FR-2015-08-10.pdf#page=8",
+    "page": 8,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2015/34-75592.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 16,
+    "release": "33-9850",
+    "date": "2015-06-19",
+    "title": "Definitions of spouse and marriage after United States v. Windsor",
+    "fileNo": "—",
+    "frDate": "2015-07-01",
+    "frCitation": "80 FR 37536",
+    "citationUrl": "https://www.govinfo.gov/link/fr/80/37536",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2015-07-01/pdf/FR-2015-07-01.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2015-07-01/pdf/FR-2015-07-01.pdf#page=16",
+    "page": 16,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2015/33-9850.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 17,
+    "release": "34-74936",
+    "date": "2015-05-12",
+    "title": "Forward contracts with embedded volumetric optionality (final)",
+    "fileNo": "S7-16-11",
+    "frDate": "2015-05-18",
+    "frCitation": "80 FR 28239",
+    "citationUrl": "https://www.govinfo.gov/link/fr/80/28239",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2015-05-18/pdf/FR-2015-05-18.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2015-05-18/pdf/FR-2015-05-18.pdf#page=94",
+    "page": 94,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2015/34-74936.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 18,
+    "release": "33-9681 / 34-73584",
+    "date": "2014-11-13",
+    "title": "Forward contracts with embedded volumetric optionality (proposed)",
+    "fileNo": "S7-16-11",
+    "frDate": "2014-11-20",
+    "frCitation": "79 FR 69073",
+    "citationUrl": "https://www.govinfo.gov/link/fr/79/69073",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2014-11-20/pdf/FR-2014-11-20.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2014-11-20/pdf/FR-2014-11-20.pdf#page=48",
+    "page": 48,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2014/33-9681.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 19,
+    "release": "34-72472",
+    "date": "2014-06-25",
+    "title": "Cross-border security-based swap dealer and major participant definitions",
+    "fileNo": "S7-02-13",
+    "frDate": "2014-07-09",
+    "frCitation": "79 FR 39067",
+    "citationUrl": "https://www.govinfo.gov/link/fr/79/39067",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2014-07-09/pdf/FR-2014-07-09.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/final/2014/34-72472.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.govinfo.gov/content/pkg/FR-2014-08-12/pdf/R1-2014-15337.pdf#page=1",
+    "notes": [
+      "Use the original publication (79 FR 39067) or the full corrected republication (79 FR 47278). The August 19 erratum (79 FR 48975) is not the full release."
+    ]
+  },
+  {
+    "index": 20,
+    "release": "34-67448",
+    "date": "2012-07-17",
+    "title": "Definitions of mortgage-related and small-business-related security",
+    "fileNo": "S7-06-12",
+    "frDate": "2012-07-23",
+    "frCitation": "77 FR 42980",
+    "citationUrl": "https://www.govinfo.gov/link/fr/77/42980",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2012-07-23/pdf/FR-2012-07-23.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2012-07-23/pdf/FR-2012-07-23.pdf#page=40",
+    "page": 40,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2012/34-67448.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 21,
+    "release": "34-62991",
+    "date": "2010-09-24",
+    "title": "Auditing and professional standards for brokers and dealers",
+    "fileNo": "—",
+    "frDate": "2010-10-01",
+    "frCitation": "75 FR 60616",
+    "citationUrl": "https://www.govinfo.gov/link/fr/75/60616",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2010-10-01/pdf/FR-2010-10-01.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2010/34-62991.pdf",
+    "separateFormat": "FR extract",
+    "separateUrl": "https://www.sec.gov/files/rules/interp/2010/34-62991fr.pdf#page=1",
+    "notes": []
+  },
+  {
+    "index": 22,
+    "release": "33-9144 / 34-62934 / FR-83",
+    "date": "2010-09-17",
+    "title": "Liquidity and capital resources disclosures in MD\u0026A",
+    "fileNo": "—",
+    "frDate": "2010-09-28",
+    "frCitation": "75 FR 59893",
+    "citationUrl": "https://www.govinfo.gov/link/fr/75/59893",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2010-09-28/pdf/FR-2010-09-28.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2010-09-28/pdf/FR-2010-09-28.pdf#page=295",
+    "page": 295,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2010/33-9144.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 23,
+    "release": "33-9106 / 34-61469 / FR-82",
+    "date": "2010-02-02",
+    "title": "Climate-change-related disclosures",
+    "fileNo": "—",
+    "frDate": "2010-02-08",
+    "frCitation": "75 FR 6289",
+    "citationUrl": "https://www.govinfo.gov/link/fr/75/6289",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2010-02-08/pdf/FR-2010-02-08.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2010-02-08/pdf/FR-2010-02-08.pdf#page=208",
+    "page": 208,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2010/33-9106.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 24,
+    "release": "IA-2969 / FR-81",
+    "date": "2009-12-30",
+    "title": "Independent accountant engagements under Advisers Act custody rule",
+    "fileNo": "S7-09-09",
+    "frDate": "2010-01-11",
+    "frCitation": "75 FR 1492",
+    "citationUrl": "https://www.govinfo.gov/link/fr/75/1492",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2010-01-11/pdf/FR-2010-01-11.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2010-01-11/pdf/FR-2010-01-11.pdf#page=231",
+    "page": 231,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2009/ia-2969.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 25,
+    "release": "33-9062A / 34-60519A / FR-80A",
+    "date": "2009-08-18",
+    "title": "FASB accounting standards codification",
+    "fileNo": "—",
+    "frDate": "2009-08-25",
+    "frCitation": "74 FR 42772",
+    "citationUrl": "https://www.govinfo.gov/link/fr/74/42772",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2009-08-25/pdf/FR-2009-08-25.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2009-08-25/pdf/FR-2009-08-25.pdf#page=9",
+    "page": 9,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2009/33-9062a.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 26,
+    "release": "33-8995 / 34-59192 / FR-78",
+    "date": "2008-12-31",
+    "title": "Modernization of oil and gas reporting",
+    "fileNo": "S7-15-08",
+    "frDate": "2009-01-14",
+    "frCitation": "74 FR 2157",
+    "citationUrl": "https://www.govinfo.gov/link/fr/74/2157",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2009-01-14/pdf/FR-2009-01-14.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2009-01-14/pdf/FR-2009-01-14.pdf#page=295",
+    "page": 295,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/final/2008/33-8995.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 27,
+    "release": "34-58288 / IC-28351",
+    "date": "2008-08-01",
+    "title": "Use of company websites",
+    "fileNo": "S7-23-08",
+    "frDate": "2008-08-07",
+    "frCitation": "73 FR 45862",
+    "citationUrl": "https://www.govinfo.gov/link/fr/73/45862",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2008-08-07/pdf/FR-2008-08-07.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2008-08-07/pdf/FR-2008-08-07.pdf#page=17",
+    "page": 17,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2008/34-58288.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 28,
+    "release": "33-8810 / 34-55929 / FR-77",
+    "date": "2007-06-20",
+    "title": "Management reports on internal control over financial reporting",
+    "fileNo": "S7-24-06",
+    "frDate": "2007-06-27",
+    "frCitation": "72 FR 35323",
+    "citationUrl": "https://www.govinfo.gov/link/fr/72/35323",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2007-06-27/pdf/FR-2007-06-27.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2007-06-27/pdf/FR-2007-06-27.pdf#page=194",
+    "page": 194,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2007/33-8810.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 29,
+    "release": "34-54165",
+    "date": "2006-07-18",
+    "title": "Client commission practices under Exchange Act Section 28(e)",
+    "fileNo": "S7-13-06",
+    "frDate": "2006-07-24",
+    "frCitation": "71 FR 41977",
+    "citationUrl": "https://www.govinfo.gov/link/fr/71/41977",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2006-07-24/pdf/FR-2006-07-24.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2006-07-24/pdf/FR-2006-07-24.pdf#page=262",
+    "page": 262,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/2006/34-54165.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 30,
+    "release": "33-8642 / 34-52885 / IC-27178",
+    "date": "2005-12-05",
+    "title": "Vaccine stockpile accounting guidance",
+    "fileNo": "—",
+    "frDate": "2005-12-09",
+    "frCitation": "70 FR 73344",
+    "citationUrl": "https://www.govinfo.gov/link/fr/70/73344",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2005-12-09/pdf/FR-2005-12-09.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/33-8642.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.govinfo.gov/content/pkg/FR-2005-12-09/pdf/05-23843.pdf#page=1",
+    "notes": [
+      "The supplied catalogue and the Commission index give 70 FR 73343, but the official published document and Federal Register metadata confirm the opening page is 73344; the row uses that corrected citation."
+    ]
+  },
+  {
+    "index": 31,
+    "release": "34-52635",
+    "date": "2005-10-19",
+    "title": "Client commission practices under Exchange Act Section 28(e), proposed",
+    "fileNo": "S7-09-05",
+    "frDate": "2005-10-25",
+    "frCitation": "70 FR 61699",
+    "citationUrl": "https://www.govinfo.gov/link/fr/70/61699",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2005-10-25/pdf/FR-2005-10-25.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2005-10-25/pdf/FR-2005-10-25.pdf#page=161",
+    "page": 161,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/34-52635.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 32,
+    "release": "33-8565 / 34-51500 / IC-26828",
+    "date": "2005-04-07",
+    "title": "Prohibited conduct in IPO allocations",
+    "fileNo": "S7-03-05",
+    "frDate": "2005-04-13",
+    "frCitation": "70 FR 19671",
+    "citationUrl": "https://www.govinfo.gov/link/fr/70/19671",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2005-04-13/pdf/FR-2005-04-13.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2005-04-13/pdf/FR-2005-04-13.pdf#page=424",
+    "page": 424,
+    "status": "Supplied",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/33-8565.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 33,
+    "release": "33-8422 / FR-73",
+    "date": "2004-05-14",
+    "title": "PCAOB Auditing Standard No. 1 guidance",
+    "fileNo": "—",
+    "frDate": "2004-05-20",
+    "frCitation": "69 FR 29064",
+    "citationUrl": "https://www.govinfo.gov/link/fr/69/29064",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2004-05-20/pdf/FR-2004-05-20.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2004-05-20/pdf/FR-2004-05-20.pdf#page=27",
+    "page": 27,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2004/05/commission-guidance-regarding-public-company-accounting-oversight-boards-auditing-related",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 34,
+    "release": "33-8350 / 34-48960 / FR-72",
+    "date": "2003-12-19",
+    "title": "MD\u0026A financial condition and results guidance",
+    "fileNo": "—",
+    "frDate": "2003-12-29",
+    "frCitation": "68 FR 75055",
+    "citationUrl": "https://www.govinfo.gov/link/fr/68/75055",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2003-12-29/pdf/FR-2003-12-29.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2003-12-29/pdf/FR-2003-12-29.pdf#page=234",
+    "page": 234,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2003/12/commission-guidance-regarding-managements-discussion-analysis-financial-condition-results-operations",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 35,
+    "release": "34-48795",
+    "date": "2003-11-17",
+    "title": "Rule 3b-3 and married put transactions",
+    "fileNo": "—",
+    "frDate": "2003-11-21",
+    "frCitation": "68 FR 65819",
+    "citationUrl": "https://www.govinfo.gov/link/fr/68/65819",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2003-11-21/pdf/FR-2003-11-21.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2003-11-21/pdf/FR-2003-11-21.pdf#page=200",
+    "page": 200,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2003/11/commission-guidance-rule-3b-3-married-put-transactions",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 36,
+    "release": "34-47910",
+    "date": "2003-05-22",
+    "title": "Books and records requirements for brokers and dealers",
+    "fileNo": "—",
+    "frDate": "2003-05-29",
+    "frCitation": "68 FR 32307",
+    "citationUrl": "https://www.govinfo.gov/link/fr/68/32307",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2003-05-29/pdf/FR-2003-05-29.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2003-05-29/pdf/FR-2003-05-29.pdf#page=377",
+    "page": 377,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2003/05/books-records-requirements-brokers-dealers-under-securities-exchange-act-1934",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 37,
+    "release": "34-47806",
+    "date": "2003-05-07",
+    "title": "Electronic storage of broker-dealer records",
+    "fileNo": "—",
+    "frDate": "2003-05-12",
+    "frCitation": "68 FR 25281",
+    "citationUrl": "https://www.govinfo.gov/link/fr/68/25281",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2003-05-12/pdf/FR-2003-05-12.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2003-05-12/pdf/FR-2003-05-12.pdf#page=10",
+    "page": 10,
+    "status": "Checked",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2003/05/electronic-storage-broker-dealer-records",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 38,
+    "release": "33-8107 / 34-46101",
+    "date": "2002-06-21",
+    "title": "Guidance for trading in security futures products",
+    "fileNo": "S7-23-02",
+    "frDate": "2002-06-27",
+    "frCitation": "67 FR 43234",
+    "citationUrl": "https://www.govinfo.gov/link/fr/67/43234",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2002-06-27/pdf/FR-2002-06-27.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2002-06-27/pdf/FR-2002-06-27.pdf#page=26",
+    "page": 26,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2002/06/commission-guidance-application-certain-provisions-securities-act-1933-securities-exchange-act-1934",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 39,
+    "release": "34-45194",
+    "date": "2001-12-27",
+    "title": "Scope of Exchange Act Section 28(e)",
+    "fileNo": "—",
+    "frDate": "2002-01-02",
+    "frCitation": "67 FR 6",
+    "citationUrl": "https://www.govinfo.gov/link/fr/67/6",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2002-01-02/pdf/FR-2002-01-02.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2002-01-02/pdf/FR-2002-01-02.pdf#page=13",
+    "page": 13,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2001/12/commission-guidance-scope-section-28e-exchange-act",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 40,
+    "release": "33-8005A / 34-44820 / FR-58",
+    "date": "2001-09-21",
+    "title": "Weekly trading volume under Rule 144 and Rule 10b5-1 plans",
+    "fileNo": "—",
+    "frDate": "2001-09-27",
+    "frCitation": "66 FR 49273",
+    "citationUrl": "https://www.govinfo.gov/link/fr/66/49273",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2001-09-27/pdf/FR-2001-09-27.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2001-09-27/pdf/FR-2001-09-27.pdf#page=10",
+    "page": 10,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2001/09/calculation-average-weekly-trading-volume-under-rule-144-termination-rule-10b5-1-trading-plan",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 41,
+    "release": "33-8004 / 34-44792 / IC-25157 / FR-57",
+    "date": "2001-09-14",
+    "title": "Bookkeeping services by auditors in emergencies",
+    "fileNo": "—",
+    "frDate": "2001-09-20",
+    "frCitation": "66 FR 48335",
+    "citationUrl": "https://www.govinfo.gov/link/fr/66/48335",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2001-09-20/pdf/FR-2001-09-20.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2001-09-20/pdf/FR-2001-09-20.pdf#page=20",
+    "page": 20,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2001/09/bookkeeping-services-provided-auditors-audit-clients-emergency-or-other-unusual-situations",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 42,
+    "release": "33-7985 / 34-44424 / 35-27419 / IC-25003",
+    "date": "2001-06-14",
+    "title": "E-SIGN Act and issuer record retention",
+    "fileNo": "—",
+    "frDate": "2001-06-21",
+    "frCitation": "66 FR 33175",
+    "citationUrl": "https://www.govinfo.gov/link/fr/66/33175",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/FR-2001-06-21.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2001-06-21/pdf/FR-2001-06-21.pdf#page=28",
+    "page": 28,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2001/06/application-electronic-signatures-global-national-commerce-act-record-retention-requirements",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 43,
+    "release": "34-44238",
+    "date": "2001-05-01",
+    "title": "Broker-dealer electronic storage under E-SIGN and Rule 17a-4(f)",
+    "fileNo": "—",
+    "frDate": "2001-05-07",
+    "frCitation": "66 FR 22916",
+    "citationUrl": "https://www.govinfo.gov/link/fr/66/22916",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2001-05-07/pdf/FR-2001-05-07.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2001-05-07/pdf/FR-2001-05-07.pdf#page=25",
+    "page": 25,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2001/05/commission-guidance-broker-dealers-use-electronic-storage-media-under-electronic-signatures-global",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 44,
+    "release": "34-43069 / IC-24564",
+    "date": "2000-07-24",
+    "title": "Mini-tender and limited partnership tender offers",
+    "fileNo": "—",
+    "frDate": "2000-07-31",
+    "frCitation": "65 FR 46581",
+    "citationUrl": "https://www.govinfo.gov/link/fr/65/46581",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2000-07-31/pdf/FR-2000-07-31.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2000-07-31/pdf/FR-2000-07-31.pdf#page=22",
+    "page": 22,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2000/07/commission-guidance-mini-tender-offers-limited-partnership-tender-offers",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 45,
+    "release": "34-42728",
+    "date": "2000-04-28",
+    "title": "Use of electronic media",
+    "fileNo": "S7-11-00",
+    "frDate": "2000-05-04",
+    "frCitation": "65 FR 25843",
+    "citationUrl": "https://www.govinfo.gov/link/fr/65/25843",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-2000-05-04/pdf/FR-2000-05-04.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-2000-05-04/pdf/FR-2000-05-04.pdf#page=22",
+    "page": 22,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/2000/04/use-electronic-media",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 46,
+    "release": "IC-24083",
+    "date": "1999-10-14",
+    "title": "Independent directors of investment companies",
+    "fileNo": "—",
+    "frDate": "1999-11-03",
+    "frCitation": "64 FR 59877",
+    "citationUrl": "https://www.govinfo.gov/link/fr/64/59877",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1999-11-03/pdf/FR-1999-11-03.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1999-11-03/pdf/FR-1999-11-03.pdf#page=282",
+    "page": 282,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1999/10/interpretive-matters-concerning-independent-directors-investment-companies",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 47,
+    "release": "33-7609",
+    "date": "1998-11-09",
+    "title": "FAQ on Year 2000 disclosure consequences",
+    "fileNo": "—",
+    "frDate": "1998-11-16",
+    "frCitation": "63 FR 63758",
+    "citationUrl": "https://www.govinfo.gov/link/fr/63/63758",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1998-11-16/pdf/FR-1998-11-16.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1998-11-16/pdf/FR-1998-11-16.pdf#page=175",
+    "page": 175,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1998/11/frequently-asked-questions-about-statement-commission-regarding-disclosure-year-2000-issues",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 48,
+    "release": "33-7558",
+    "date": "1998-07-29",
+    "title": "Year 2000 disclosure consequences",
+    "fileNo": "—",
+    "frDate": "1998-08-04",
+    "frCitation": "63 FR 41394",
+    "citationUrl": "https://www.govinfo.gov/link/fr/63/41394",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1998-08-04/pdf/FR-1998-08-04.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1998-08-04/pdf/FR-1998-08-04.pdf#page=16",
+    "page": 16,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1998/07/statement-commission-regarding-disclosure-year-2000-issues-consequences-public-companies-investment",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 49,
+    "release": "IA-1732",
+    "date": "1998-07-17",
+    "title": "Interpretation of Advisers Act Section 206(3)",
+    "fileNo": "—",
+    "frDate": "1998-07-23",
+    "frCitation": "63 FR 39505",
+    "citationUrl": "https://www.govinfo.gov/link/fr/63/39505",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1998-07-23/pdf/FR-1998-07-23.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1998-07-23/pdf/FR-1998-07-23.pdf#page=38",
+    "page": 38,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1998/07/interpretation-section-2063-investment-advisers-act-1940",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 50,
+    "release": "34-39829",
+    "date": "1998-04-06",
+    "title": "Confirmation and affirmation of securities trades; matching",
+    "fileNo": "S7-10-98",
+    "frDate": "1998-04-13",
+    "frCitation": "63 FR 17943",
+    "citationUrl": "https://www.govinfo.gov/link/fr/63/17943",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1998-04-13/pdf/FR-1998-04-13.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1998-04-13/pdf/FR-1998-04-13.pdf#page=20",
+    "page": 20,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1998/04/confirmation-affirmation-securities-trades-matching",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 51,
+    "release": "33-7516",
+    "date": "1998-03-23",
+    "title": "Offshore securities offerings and investment services websites",
+    "fileNo": "—",
+    "frDate": "1998-03-27",
+    "frCitation": "63 FR 14806",
+    "citationUrl": "https://www.govinfo.gov/link/fr/63/14806",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1998-03-27/pdf/FR-1998-03-27.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1998-03-27/pdf/FR-1998-03-27.pdf#page=12",
+    "page": 12,
+    "status": "Supplied",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1998/03/statement-commission-regarding-use-internet-web-sites-offer-securities-solicit-securities",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 52,
+    "release": "33-7288",
+    "date": "1996-05-09",
+    "title": "Electronic delivery by broker-dealers, transfer agents and advisers",
+    "fileNo": "S7-13-96",
+    "frDate": "1996-05-15",
+    "frCitation": "61 FR 24644",
+    "citationUrl": "https://www.govinfo.gov/link/fr/61/24644",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1996-05-15/pdf/FR-1996-05-15.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1996-05-15/pdf/FR-1996-05-15.pdf#page=217",
+    "page": 217,
+    "status": "Supplied",
+    "commissionFormat": "TXT",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/33-7288.txt",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 53,
+    "release": "33-7233 / 34-36345 / IC-21399",
+    "date": "1995-10-06",
+    "title": "Use of electronic media for delivery purposes",
+    "fileNo": "S7-31-95",
+    "frDate": "1995-10-13",
+    "frCitation": "60 FR 53458",
+    "citationUrl": "https://www.govinfo.gov/link/fr/60/53458",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1995-10-13/pdf/FR-1995-10-13.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1995-10-13/pdf/FR-1995-10-13.pdf#page=218",
+    "page": 218,
+    "status": "Supplied",
+    "commissionFormat": "TXT",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/33-7233.txt",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 54,
+    "release": "33-7190",
+    "date": "1995-06-27",
+    "title": "Problematic practices under Regulation S",
+    "fileNo": "S7-20-95",
+    "frDate": "1995-07-10",
+    "frCitation": "60 FR 35663",
+    "citationUrl": "https://www.govinfo.gov/link/fr/60/35663",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1995-07-10/pdf/FR-1995-07-10.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1995-07-10/pdf/FR-1995-07-10.pdf#page=207",
+    "page": 207,
+    "status": "Supplied",
+    "commissionFormat": "TXT",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/33-7190.txt",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 55,
+    "release": "33-7049 / 34-33741 / FR-42",
+    "date": "1994-03-09",
+    "title": "Disclosure obligations of municipal securities issuers",
+    "fileNo": "S7-04-94",
+    "frDate": "1994-03-17",
+    "frCitation": "59 FR 12748",
+    "citationUrl": "https://www.govinfo.gov/link/fr/59/12748",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1994-03-17/pdf/FR-1994-03-17.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1994/33-7049.pdf",
+    "separateFormat": "Document",
+    "separateUrl": "https://www.sec.gov/files/rules/interp/1994/33-7049.pdf#page=2",
+    "notes": [
+      "The cross-listed Exchange Act reference is 59 FR 12758. The Commission's archived scan opens at the original printed page 12748 on PDF page 2; the position in the complete daily issue is still pending."
+    ]
+  },
+  {
+    "index": 56,
+    "release": "34-31661 / IA-1357",
+    "date": "1992-12-12",
+    "title": "Registration of successors to broker-dealers and advisers",
+    "fileNo": "—",
+    "frDate": "1993-01-04",
+    "frCitation": "58 FR 11",
+    "citationUrl": "https://www.govinfo.gov/link/fr/58/11",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1993-01-04/pdf/FR-1993-01-04.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1993-01-04/pdf/FR-1993-01-04.pdf#page=19",
+    "page": 19,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1992/34-31661.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 57,
+    "release": "33-6900 / 34-29314",
+    "date": "1991-06-17",
+    "title": "Limited partnership reorganizations and public offerings",
+    "fileNo": "—",
+    "frDate": "1991-06-25",
+    "frCitation": "56 FR 28979",
+    "citationUrl": "https://www.govinfo.gov/link/fr/56/28979",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1991-06-25/pdf/FR-1991-06-25.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1991-06-25/pdf/FR-1991-06-25.pdf#page=175",
+    "page": 175,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1991/33-6900.pdf",
+    "separateFormat": "FR extract",
+    "separateUrl": "https://www.sec.gov/files/rules/interp/1991/33-6900.pdf",
+    "notes": [
+      "56 FR 28979 is the Securities Act beginning page; its Exchange Act cross-list appears at 56 FR 28986."
+    ]
+  },
+  {
+    "index": 58,
+    "release": "33-6835 / 34-26831 / IC-16961 / FR-36",
+    "date": "1989-05-18",
+    "title": "MD\u0026A and investment company disclosure",
+    "fileNo": "—",
+    "frDate": "1989-05-24",
+    "frCitation": "54 FR 22427",
+    "citationUrl": "https://www.govinfo.gov/link/fr/54/22427",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1989-05-24/pdf/FR-1989-05-24.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1989-05-24/pdf/FR-1989-05-24.pdf#page=31",
+    "page": 31,
+    "status": "Checked",
+    "commissionFormat": "HTML",
+    "commissionUrl": "https://www.sec.gov/rules-regulations/1989/05/managements-discussion-analysis-financial-condition-results-operations-certain-investment-company",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 59,
+    "release": "IA-1092",
+    "date": "1987-10-08",
+    "title": "Applicability of Advisers Act to financial planners and consultants",
+    "fileNo": "—",
+    "frDate": "1987-10-16",
+    "frCitation": "52 FR 38400",
+    "citationUrl": "https://www.govinfo.gov/link/fr/52/38400",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1987-10-16/pdf/FR-1987-10-16.pdf",
+    "pageUrl": "",
+    "page": null,
+    "status": "Pending",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1987/ia-1092.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 60,
+    "release": "IA-770",
+    "date": "1981-08-13",
+    "title": "Applicability of Advisers Act to financial planners and consultants",
+    "fileNo": "—",
+    "frDate": "1981-08-18",
+    "frCitation": "46 FR 41771",
+    "citationUrl": "https://www.govinfo.gov/link/fr/46/41771",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1981-08-18/pdf/FR-1981-08-18.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1981-08-18/pdf/FR-1981-08-18.pdf#page=27",
+    "page": 27,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1981/ia-770.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 61,
+    "release": "34-17111",
+    "date": "1980-09-02",
+    "title": "Regulation of Transfer Agents",
+    "fileNo": "—",
+    "frDate": "1980-09-11",
+    "frCitation": "45 FR 59840",
+    "citationUrl": "https://www.govinfo.gov/link/fr/45/59840",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1980-09-11/pdf/FR-1980-09-11.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1980-09-11/pdf/FR-1980-09-11.pdf#page=20",
+    "page": 20,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1980/34-17111.pdf",
+    "separateFormat": "FR extract",
+    "separateUrl": "https://www.sec.gov/files/rules/interp/1980/34-17111.pdf",
+    "notes": [
+      "The interpretation begins at PDF page 20 of the complete daily issue (45 FR 59840). The Commission's PDF contains the 18-page printed Federal Register extract. The existing TAR2 reference points farther into the same issue for a particular passage and is retained."
+    ]
+  },
+  {
+    "index": 62,
+    "release": "34-15292",
+    "date": "1978-11-02",
+    "title": "Rule 13f-1 and Form 13F interpretive positions",
+    "fileNo": "—",
+    "frDate": "1978-11-14",
+    "frCitation": "43 FR 52697",
+    "citationUrl": "https://www.govinfo.gov/link/fr/43/52697",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1978-11-14/pdf/FR-1978-11-14.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1978-11-14/pdf/FR-1978-11-14.pdf#page=15",
+    "page": 15,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/34-15292.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 63,
+    "release": "34-10429",
+    "date": "1973-10-12",
+    "title": "Guidelines for control locations for foreign securities",
+    "fileNo": "—",
+    "frDate": "1973-10-23",
+    "frCitation": "38 FR 29217",
+    "citationUrl": "https://www.govinfo.gov/link/fr/38/29217",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1973-10-23/pdf/FR-1973-10-23.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1973-10-23/pdf/FR-1973-10-23.pdf#page=15",
+    "page": 15,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1973/34-10429.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 64,
+    "release": "33-5347",
+    "date": "1973-01-04",
+    "title": "Condominium offerings under federal securities laws",
+    "fileNo": "—",
+    "frDate": "1973-01-18",
+    "frCitation": "38 FR 1735",
+    "citationUrl": "https://www.govinfo.gov/link/fr/38/1735",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1973-01-18/pdf/FR-1973-01-18.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1973-01-18/pdf/FR-1973-01-18.pdf#page=23",
+    "page": 23,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1973/33-5347.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": []
+  },
+  {
+    "index": 65,
+    "release": "33-5211",
+    "date": "1971-11-30",
+    "title": "Multi-level distributorships and pyramid sales plans",
+    "fileNo": "—",
+    "frDate": "1971-12-08",
+    "frCitation": "36 FR 23289",
+    "citationUrl": "https://www.govinfo.gov/link/fr/36/23289",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1971-12-08/pdf/FR-1971-12-08.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1971-12-08/pdf/FR-1971-12-08.pdf#page=9",
+    "page": 9,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1971/33-5211.pdf",
+    "separateFormat": "",
+    "separateUrl": "",
+    "notes": [
+      "The release date is Nov. 30, 1971, but the original issue is Dec. 8, 1971. The printed release also identifies 34-9387."
+    ]
+  },
+  {
+    "index": 66,
+    "release": "33-4298 / 34-6419 / IC-3140",
+    "date": "1960-11-18",
+    "title": "Federal securities laws and REITs",
+    "fileNo": "—",
+    "frDate": "1960-11-29",
+    "frCitation": "25 FR 12177",
+    "citationUrl": "https://www.govinfo.gov/link/fr/25/12177",
+    "issueUrl": "https://www.govinfo.gov/content/pkg/FR-1960-11-29/pdf/FR-1960-11-29.pdf",
+    "pageUrl": "https://www.govinfo.gov/content/pkg/FR-1960-11-29/pdf/FR-1960-11-29.pdf#page=15",
+    "page": 15,
+    "status": "Checked",
+    "commissionFormat": "PDF",
+    "commissionUrl": "https://www.sec.gov/files/rules/interp/1960/33-4298.pdf",
+    "separateFormat": "FR extract",
+    "separateUrl": "https://www.sec.gov/files/rules/interp/1960/33-4298.pdf",
+    "notes": [
+      "The Commission PDF is a scan of the original Federal Register pages, beginning at 25 FR 12177."
+    ]
+  }
+];
+/* CATALOGUE END */
+    const body = document.getElementById("body");
+    const search = document.getElementById("query");
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, character => ({
+        "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+      })[character]);
+    }
+
+    function link(url, label, className = "") {
+      if (!url || !url.startsWith("https://")) return "—";
+      return `<a class="${className}" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}</a>`;
+    }
+
+    function previewTarget(entry) {
+      if (entry.pageUrl) return {url: entry.pageUrl, label: "Open full issue at page " + entry.page, description: "Full daily issue, PDF page " + entry.page + " (" + entry.status.toLowerCase() + ")."};
+      if (entry.separateUrl) return {url: entry.separateUrl, label: "Open separate official document", description: "The full-issue page position is pending. Showing the separate official document instead."};
+      return {url: entry.citationUrl, label: "Open GovInfo citation", description: "The full-issue page position is pending. Showing the official citation lookup."};
+    }
+
+    function render() {
+      const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const filtered = entries.filter(entry => {
+        const haystack = [entry.release, entry.title, entry.date, entry.frDate, entry.frCitation, entry.fileNo, entry.status, ...entry.notes].join(" ").toLowerCase();
+        return words.every(word => haystack.includes(word));
+      });
+      const totals = ["Checked", "Supplied", "Pending"].map(status => entries.filter(entry => entry.status === status).length);
+      document.getElementById("count").textContent = `${filtered.length} of ${entries.length} releases · ${totals[0]} independently checked · ${totals[1]} supplied · ${totals[2]} pending`;
+      body.innerHTML = filtered.length ? filtered.map(entry => {
+        const target = previewTarget(entry);
+        return `<tr>
+          <td>${entry.index}</td>
+          <td>${escapeHtml(entry.release)}${entry.fileNo !== "—" ? `<div class="note">${escapeHtml(entry.fileNo)}</div>` : ""}</td>
+          <td>${escapeHtml(entry.title)}</td><td>${escapeHtml(entry.date)}</td><td>${escapeHtml(entry.frDate)}</td>
+          <td>${link(entry.citationUrl, entry.frCitation)}</td>
+          <td class="${entry.status.toLowerCase()}">${entry.page ?? "—"}<div class="note">${escapeHtml(entry.status)}</div></td>
+          <td>${link(target.url, entry.page ? "Jump to page" : entry.separateUrl ? "Official document" : "GovInfo citation", "jump")}</td>
+          <td>${link(entry.issueUrl, "Full issue")}</td><td>${link(entry.commissionUrl, entry.commissionFormat)}</td>
+          <td>${link(entry.separateUrl, entry.separateFormat)}</td>
+          <td><button data-index="${entry.index}" aria-label="Preview ${escapeHtml(entry.release)}">Preview</button></td>
+        </tr>`;
+      }).join("") : '<tr><td colspan="12" class="empty">No matching releases.</td></tr>';
+    }
+
+    function showPreview(entry) {
+      const target = previewTarget(entry);
+      document.getElementById("previewTitle").textContent = `${entry.release} · ${entry.frCitation} · ${entry.frDate}`;
+      document.getElementById("previewStatus").textContent = target.description;
+      document.getElementById("previewLinks").innerHTML = [
+        link(target.url, target.label), link(entry.issueUrl, "Full daily issue"), link(entry.citationUrl, "GovInfo citation"), link(entry.commissionUrl, "Commission copy")
+      ].join("");
+      document.getElementById("previewNotes").innerHTML = entry.notes.map(note => `<p class="note">${escapeHtml(note)}</p>`).join("");
+      const frame = document.getElementById("frame");
+      frame.hidden = false;
+      frame.src = target.url;
+      document.getElementById("previewTitle").focus({preventScroll: true});
+      document.getElementById("preview").scrollIntoView({behavior: "smooth", block: "start"});
+    }
+
+    search.addEventListener("input", render);
+    body.addEventListener("click", event => {
+      const button = event.target.closest("button[data-index]");
+      if (!button) return;
+      const entry = entries.find(item => item.index === Number(button.dataset.index));
+      if (entry) showPreview(entry);
+    });
+    render();
+  </script>
+</body>
+</html>

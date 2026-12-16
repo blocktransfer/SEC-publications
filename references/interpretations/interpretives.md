@@ -2,6 +2,8 @@
 
 Separate from the [staff telephone interpretations](1997/README.md) and [Corporation Finance interpretations](corpfin-alts/current/), this directory indexes the Commission's published interpretive releases and guidance as listed in its [interpretive release index](https://www.sec.gov/taxonomy/term/178891) ([second page](https://www.sec.gov/taxonomy/term/178891?page=1)). It includes proposals and published staff positions when the index lists them; inclusion does not establish that any interpretation is final or still effective.
 
+[Download the interactive HTML viewer](interpretives.html) and open it in a browser for filtering and inline Federal Register previews. After editing this catalogue, run `python3 render-interpretives.py` in this directory to refresh the standalone viewer (or use `--check` to check for stale data).
+
 ## Catalogue
 
 As of December 16, 2026, the index contains 123 entries, representing 66 distinct release records after deduplication by release number(s). The release identifiers and issuance dates below were reconciled against the current index. File numbers are included where the index supplies them; a dash does not imply that no file number exists.
