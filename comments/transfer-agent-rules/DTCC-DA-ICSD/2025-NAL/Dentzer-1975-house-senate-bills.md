@@ -183,14 +183,14 @@ In 1972, Federal Reserve Chairman Arthur Burns objected to the House approach be
 
 Primary source:
 - Arthur F. Burns to Harrison A. Williams Jr., Oct. 12, 1972:  
-  https://www.sechistorical.org/collection/papers/1970/1972_1013_SparkmanBurnsLegislation.pdf
+  https://wooten.link/sechistorical-1972-sparkman-burns
 
 Moss's own 1972 H.R. 14826 likewise represented the more SEC-centered side of the debate.
 
 In 1973, H.R. 5050 was more explicit still. The SEC described Title IV as making the SEC the "sole regulator" of clearing agencies, depositories, and transfer agents.
 
 SEC comments on H.R. 5050:
-- https://www.sechistorical.org/collection/papers/1970/1973_0102_HR5050.pdf
+- https://wooten.link/sechistorical-1973-hr-5050
 
 ### But H.R. 4111 had moved by 1975
 

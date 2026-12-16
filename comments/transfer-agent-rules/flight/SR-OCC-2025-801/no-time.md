@@ -23,7 +23,7 @@ It was always clear to Henderson that the postal workers' union had more politic
 ## possibl;e _Id_ but probably _supra_ note {{^cede<->occ}} ON CAT
 staff periovusly expfressed 
 "the SEC does not favor public reporting that reveals potentially sensitive trading stragegies, and furthermore that the SEC lacks authority to impose such a requirement without legislation."
-at https://www.sechistorical.org/collection/papers/1990/1991_1206_ShortRegulation.pdf#page=16
+at https://wooten.link/sechistorical-1991-short-regulation-p16
 
 
 

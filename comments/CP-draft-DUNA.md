@@ -115,7 +115,7 @@ Implicates the 400k monthly chat from May 2024 (most likely on the 28th without 
 
 ## same as the fed tri-partry thing but  specific stories
 Cede & Co. v. Technicolor... supports intro seg'm
-https://www.sechistorical.org/collection/papers/1970/1976_0101_DTCAR.pdf
+https://wooten.link/sechistorical-1976-dtc-report
 https://www.finra.org/rules-guidance/notices/93-77#:~:text= PLEDGE
 https://www.finra.org/rules-guidance/notices/93-77#:~:text= DREXEL
 https://archives.federalregister.gov/issue_slice/1993/10/13/52889-52917.pdf#page=4

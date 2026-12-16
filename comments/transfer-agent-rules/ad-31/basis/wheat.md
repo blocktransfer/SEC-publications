@@ -1,4 +1,4 @@
-cite the rel https://sechistorical.org/digital-archive/disclosures-to-investors-a-reappraisal-of-federal-administrative-policies-under-the-33-and-34-acts-by-francis-m-wheat-the-wheat-report-disclosures-to-investors
+cite the rel https://wooten.link/sechistorical-wheat-report
 
 the only ref for frontmatter is https://www.google.com/books/edition/Disclosure_to_Investors_a_Reappraisal_of/B8FEAAAAIAAJ & chapter secitons & orgigitnal CV
 
