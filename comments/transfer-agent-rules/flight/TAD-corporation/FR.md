@@ -135,7 +135,7 @@ So the distinction is:
 The one-way restriction was temporary; the regional depository model itself was also temporary. The market did achieve interdepository book-entry transfers, but the longer-term outcome was consolidation around DTC rather than a lasting decentralized network.
 
 BASIC 56–57
-https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf#page=65).
+https://wooten.link/sechistorical-1984-basic-teamwork-p65).
 
 </details>
 

@@ -5,7 +5,7 @@ basis early-cooperative-era-1930s1970s.md in DR -- but its not exattlc dircitl s
 > TH eCommissino unsed to work hadnd -in -adtad with Cordgress to steramilen market rugecoitn. TH eywere togithe.. [thiy n'' needs worsihidpping] to de whan was seneedde for eth ininevr )(see if we can ifend {Small Investor Protection provisions of H.R. 7999 in 1960})
 
 
-and then from ehre it's as stnirght tohet to https://sechistorical.org/wp-content/uploads/1963_SSMkt_Chapter_06_7.pdf whihch at 323 sets up the 1% tarding fees on ifked commissinos which are remaketbaely simimial to the prorpesd 3643 venues.
+and then from ehre it's as stnirght tohet to https://wooten.link/sechistorical-1963-study-6-7 whihch at 323 sets up the 1% tarding fees on ifked commissinos which are remaketbaely simimial to the prorpesd 3643 venues.
  u to 7.35% on smal tx of 600 /mo in todays dollars at 326
 
 

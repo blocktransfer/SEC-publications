@@ -45,7 +45,7 @@ Dir cite ref is Consumer Fin. Prot. Bureau v. Cmty. Fin. Servs. Ass'n of Am., Lt
 
 > Throughout my tenure, I have listened to your stories about outdated systems and lack of market data access. I have heard about the elaborate work-around techniques you created to reach market data in order to surveil the market. I commend your dedication in working to improve the SEC's inadequate to non-existent access to market data and the adverse impact it has had on your ability to surveil the capital market.
 
-n.1 dicect surevlence 1980 https://www.sechistorical.org/collection/papers/1980/1980_0101_SECSurveillance.pdf at 2+
+n.1 dicect surevlence 1980 https://wooten.link/sechistorical-1980-sec-surveillance at 2+
 
 As you know, the Commission's Market Oversight and Surveillance System (MOSS) has been criticized by the securities industry and others as costly and duplicative of the exchanges' and the NASD's market surveillance systems... In August, the SROs committed to the timely implementation of effective audit trail and inter-market surveillance systems. Fulfillment of these commitments will permit the Commission to revert to an oversight role in support of the SROs. This self-regulatory initiative is being closely monitored by Congressional committees, the press and others. It is important that it succeed in order to assure the primacy of the SROs' responsibilities in these areas and to maintain investors' confidence in the integrity of our securities markets.") 
 https://www.sec.gov/news/speech/1981/120281shad.pdf

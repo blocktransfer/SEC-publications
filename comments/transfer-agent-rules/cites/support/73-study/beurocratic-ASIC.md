@@ -4,7 +4,7 @@ it shoeld come after the MN docs
 
 ### orig (SEC cite in CP)
 
-BASIC AA https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf WHICH IS FR CP @ n.298
+BASIC AA https://wooten.link/sechistorical-1984-basic-teamwork WHICH IS FR CP @ n.298
 
 one option for this is te shotlink it to Jack's comment andthen to chang ethe ref after we both subti to the appendix page of WhyDCS 
 
@@ -14,7 +14,7 @@ cite th eformal irc
 
 ### precursory annual report
 
-https://demo.sechistorical.org/collection/papers/1970/1971_0201_BasicReport.pdf
+https://wooten.link/sechistorical-1971-basic-report
 
 there is a lot here
 
@@ -92,15 +92,15 @@ docs:
    [House 1971 hearings, Part 5 — GovInfo (ADL report at pp. 2560–2595)](https://www.govinfo.gov/app/details/CHRG-92hhrg67228Op5/CHRG-92hhrg67228Op5)   ************************************todo****************************** CITE ••
 
 2. **BASIC Task Force, *A Consideration of the Mechanics of Operation of Two Alternative Depository Systems* (Oct. 19, 1970)** — the **47-page** comparison of the modular system against one comprehensive depository. I still have **not found the standalone 47-page memorandum digitized online**. BASIC's own retrospective identifies its title, date and length and summarizes its conclusions at printed **p. 21**. 
-   [BASIC — Interindustry Teamwork, discussion of the Oct. 19, 1970 memorandum](https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf)
+   [BASIC — Interindustry Teamwork, discussion of the Oct. 19, 1970 memorandum](https://wooten.link/sechistorical-1984-basic-teamwork)
 
 3. **BASIC, *Year-End Report* (Feb. 1971)** — the public summary. Project **12, “Single Depository vs. ‘Two Module’ System,”** is on **printed p. 6** (continuing into the CSDS discussion on p. 7). It expressly describes the alternative where brokers' balances reside in a broker module that itself has an account with the central depository. ([SEC Historical Society][1])
-   [BASIC February 1971 Year-End Report — direct PDF](https://www.sechistorical.org/collection/papers/1970/1971_0201_BasicReport.pdf)
+   [BASIC February 1971 Year-End Report — direct PDF](https://wooten.link/sechistorical-1971-basic-report)
 
 the committee had made that last choice by March
 
-[1]: https://www.sechistorical.org/collection/papers/1970/1971_0201_BasicReport.pdf "14. Organization and Operations on CSDS."
-[2]: https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf "BASIC~ ~nterindustry Teamwork"
+[1]: https://wooten.link/sechistorical-1971-basic-report "14. Organization and Operations on CSDS."
+[2]: https://wooten.link/sechistorical-1984-basic-teamwork "BASIC~ ~nterindustry Teamwork"
 
 
 ### The biggest difference could have been the stock-borrow/fail mechanism
@@ -191,7 +191,7 @@ I think **that could genuinely have developed differently**.
 And there's a really interesting irony in BASIC's 1970 memorandum: one of the arguments *against* two modules was specifically that **cross-module settlement and collateral lending would be harder**. ([SEC Historical Society][2]) Those same frictions might also have prevented some of the later seamless pooling/netting mechanisms that made it possible to keep trading and crediting customer accounts while an underlying delivery obligation remained outstanding. The 2010 SEC proxy-system release expressly notes that a broker normally credits the customer's account even where the broker itself has not actually received the securities. ([SEC][4])
 
 [1]: https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions-8 "SEC.gov | Division of Trading and Markets:"
-[2]: https://www.sechistorical.org/collection/papers/1980/1984_0401_BasicTeamwork_1.pdf "BASIC~ ~nterindustry Teamwork"
+[2]: https://wooten.link/sechistorical-1984-basic-teamwork "BASIC~ ~nterindustry Teamwork"
 [3]: https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data "SEC.gov | Fails-to-Deliver Data"
 [4]: https://www.sec.gov/files/litigation/litreleases/2010/34-62495.pdf "Concept Release on the U.S. Proxy System"
 
